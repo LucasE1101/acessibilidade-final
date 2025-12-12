@@ -1,0 +1,104 @@
+/* ===== ESTILO GERAL FUTURISTA ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef3f8;
+    color: #1c1f26;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background: linear-gradient(135deg, #dff7ff, #b7e8ff);
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-bottom: 4px solid #6ae3ff;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin: 0;
+    color: #0a3d62;
+    text-shadow: 0 0 5px #6ae3ff;
+}
+
+.coelho {
+    height: 130px;
+    margin-bottom: 10px;
+}
+
+/* ===== MENU ===== */
+nav {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Botão futurista */
+nav button {
+    background: #6ae3ff;
+    color: #00324e;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 0 8px #6ae3ff;
+}
+
+nav button:hover {
+    background: #94f0ff;
+    box-shadow: 0 0 12px #56d7ff;
+}
+
+/* Widget do Google Translate */
+#google_translate_element {
+    background: #ffffffcc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #b5dce6;
+    backdrop-filter: blur(4px);
+}
+
+/* ===== ÁREA PRINCIPAL ===== */
+main {
+    background: #ffffffee;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Títulos futuristas */
+article h2 {
+    color: #0a3d62;
+    border-left: 4px solid #6ae3ff;
+    padding-left: 10px;
+    font-size: 1.6rem;
+    margin-top: 35px;
+    text-shadow: 0 0 5px #baf4ff;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    background: #0a3d62;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+    box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.2);
+}
